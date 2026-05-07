@@ -1,0 +1,37 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ArcGIS temporary files
+*.lock
+*.sr.lock
+*.gdb/
+*.mdb
+*.freelist
+*.spx
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Output and temporary folders
+outputs/
+temp/
+scratch/
+
+# API keys and secrets
+.env
+secrets.txt
+api_key.txt
+config.json
+
+# Large GIS files
+*.tif
+*.tiff
+*.las
+*.laz
